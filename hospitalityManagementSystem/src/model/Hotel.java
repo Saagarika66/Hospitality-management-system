@@ -1,0 +1,30 @@
+package model;
+
+public class Hotel {
+    private int hotelId;
+    private String name;
+    private String location;
+    private String amenities;
+
+    public Hotel() {}
+
+    public Hotel(String name, String location, String amenities) {
+        this.name = name;
+        this.location = location;
+        this.amenities = amenities;
+    }
+
+    public int getHotelId() { return hotelId; }
+    public void setHotelId(int hotelId) { this.hotelId = hotelId; }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+    public String getLocation() { return location; }
+    public void setLocation(String location) { this.location = location; }
+    public String getAmenities() { return amenities; }
+    public void setAmenities(String amenities) { this.amenities = amenities; }
+
+    @Override
+    public String toString() {
+        return hotelId + ": " + name + " (" + location + ")";
+    }
+}
